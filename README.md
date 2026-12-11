@@ -62,8 +62,8 @@ In 2026, enterprise software and AI systems don't fail from lack of raw model ca
 
 * **[🤗 Space: Data Quality & Governance Audit Agent (DAMA-DMBOK)](https://huggingface.co/spaces/iialonso/data-governance-audit-agent):**  
   Interactive enterprise data profiling and governance compliance engine. Evaluates tabular datasets (CSV, Parquet, JSON) across foundational DAMA-DMBOK dimensions (*Completeness, Uniqueness, Validity, Consistency, Integrity, Precision & Distribution*) with automated audit reporting and remediation insights.
-* **[📁 Dataset: DAMA-DMBOK Data Quality Benchmark](https://huggingface.co/datasets/iialonso/dama-dmbok-data-quality-benchmark):**  
-  Curated benchmark suite with synthetic enterprise master data (Customer 360 MDM, Financial Ledger, Clinical Registries) and a machine-readable data quality rule taxonomy (`rules_taxonomy.json`) for benchmarking automated data governance agents.
+* **[📁 Dataset: DAMA-DMBOK Data Quality Benchmark (v2.0)](https://huggingface.co/datasets/iialonso/dama-dmbok-data-quality-benchmark):**  
+  Deterministic, cell-level annotated benchmark suite with **2,000 synthetic records across 4 enterprise domains** (Customer 360 MDM, Financial Ledger, Clinical Healthcare EHR, and Industrial IIoT Furnace Telemetry), **473 verified ground-truth defect annotations**, and a 24-rule machine-readable taxonomy (`rules_taxonomy.json`) covering 7 DAMA-DMBOK dimensions.
 * **[🛠️ Tool: Data Quality Profiler for smolagents](https://huggingface.co/spaces/iialonso/data-quality-profiler):**  
   Data Quality Profiler Tool published on Hugging Face Hub (`Tool.from_hub("iialonso/data-quality-profiler")`). Provides deterministic CDMP® / DAMA-DMBOK quality scoring, completeness analysis, primary key detection, outlier isolation, and actionable anomaly reporting for autonomous agents.
 * **[📚 Curated Collections on Hugging Face](https://huggingface.co/iialonso#collections):**  
@@ -132,6 +132,8 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**CalebBell/thermo**](https://github.com/CalebBell/thermo) | `Chemical Thermodynamics` `Process Simulation` | High-fidelity pure component and mixture thermodynamic properties library (vapor-liquid-solid equilibrium, enthalpy, and thermal conductivities). |
 | [**oemof/tespy**](https://github.com/oemof/tespy) | `Thermal Plant Balances` `Waste Heat Recovery` | Simulation toolkit for mass and energy balances in thermal engineering systems. Ideal for modeling furnace off-gas lines, recuperators, and heat recovery loops in aluminum recycling plants. |
 | [**CoolProp/CoolProp**](https://github.com/CoolProp/CoolProp) | `Thermophysical Properties` `Flue Gas Fluids` | High-accuracy fluid and flue gas thermodynamic property formulations across extreme temperature and pressure regimes. |
+| [**tangency-labs/fieldcraft**](https://github.com/tangency-labs/fieldcraft) | `Multiphysics` `Heat & Fluids` | Open-source parametric modeler written in pure Rust for structural mechanics, heat transfer, and fluid dynamics. |
+| [**windcicada/Hundun-Flow**](https://github.com/windcicada/Hundun-Flow) | `Turbulent Combustion` `C++17 / MPI-3` | Open-source turbulent combustion CFD solver engineered for high-temperature reacting flows and burner modeling. |
 
 </details>
 
@@ -146,6 +148,8 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**ultralytics/ultralytics**](https://github.com/ultralytics/ultralytics) | `Real-Time Detection` `YOLO11` | The industry standard for high-throughput real-time object detection and instance segmentation on factory floors and scrap sorting lines. |
 | [**facebookresearch/segment-anything**](https://github.com/facebookresearch/segment-anything) | `Foundation Models` `Zero-Shot SAM` | State-of-the-art segmentation foundation model for precise boundary delineation of refractory spalling, cracks, and structural erosion. |
 | [**roboflow/supervision**](https://github.com/roboflow/supervision) | `Vision Utilities` `Tracking & Polygon` | Reusable computer vision utilities for inference annotation, polygon zone filtering, and object tracking across production camera feeds. |
+| [**M-3LAB/awesome-industrial-anomaly-detection**](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) | `Industrial AD Index` `Papers & Datasets` | Continuously updated compendium of industrial image anomaly and surface defect detection papers, models, and benchmarks. |
+| [**WenjieDu/PyPOTS**](https://github.com/WenjieDu/PyPOTS) | `Industrial Time-Series` `Missing Sensor Data` | Python toolkit with 50+ SOTA ML/DL algorithms for partially-observed time series, ideal for industrial telemetry with sensor dropouts. |
 
 </details>
 
@@ -159,6 +163,7 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**SanNianYiSi/thermal_parser**](https://github.com/SanNianYiSi/thermal_parser) | `Radiometry` `IR Metadata` | Lightweight parser for radiometric temperature matrix reconstruction and emissivity correction from raw thermal images. |
 | [**OpenThermal/libseek-thermal**](https://github.com/OpenThermal/libseek-thermal) | `Thermal SDK` `LWIR Sensors` | Open-source driver and SDK for Seek Thermal compact long-wave infrared (LWIR) camera cores. |
 | [**ESA-PhiLab/PyRawS**](https://github.com/ESA-PhiLab/PyRawS) | `Thermal Anomalies` `Hotspot Detection` | Algorithmic toolkit for high-temperature surface thermal anomaly detection, active wildfire/hotspot radiance tracking, and saturation handling. |
+| [**OnderT/XoFTR**](https://github.com/OnderT/XoFTR) | `Cross-Modal IR-RGB` `Feature Matching` | Cross-modal local feature matching between thermal infrared (TIR) and visible (RGB) imagery for multi-sensor industrial alignment. |
 
 </details>
 
@@ -172,6 +177,10 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**frangoteam/FUXA**](https://github.com/frangoteam/FUXA) | `Web SCADA` `HMI / Dashboard` | Open-source web-based process visualization and SCADA/HMI software supporting OPC-UA, Modbus, MQTT, and Siemens S7. |
 | [**Serial-Studio/Serial-Studio**](https://github.com/Serial-Studio/Serial-Studio) | `Telemetry Viz` `Multi-Sensor Bus` | High-performance multi-platform real-time telemetry dashboard for serial, CAN bus, Modbus, and MQTT industrial data streams. |
 | [**taosdata/TDengine**](https://github.com/taosdata/TDengine) | `Industrial Time-Series` `IIoT Database` | Purpose-built, high-throughput time-series database engineered for high-frequency sensor readings, pyrometers, and furnace telemetry. |
+| [**eclipse-zenoh/zenoh**](https://github.com/eclipse-zenoh/zenoh) | `Edge IIoT Protocol` `Pub/Sub & Storage` | Rust-based Eclipse protocol unifying data in motion, data at rest, and edge compute for low-latency industrial telemetry. |
+| [**emqx/emqx**](https://github.com/emqx/emqx) | `Industrial MQTT` `Scalable Broker` | High-throughput distributed MQTT broker connecting IIoT edge gateways, furnace sensors, and real-time AI pipelines. |
+| [**timescale/timescaledb**](https://github.com/timescale/timescaledb) | `Time-Series SQL` `PostgreSQL Extension` | High-performance relational time-series database packaged as a PostgreSQL extension for industrial historians and analytics. |
+| [**questdb/questdb**](https://github.com/questdb/questdb) | `High-Speed TSDB` `Columnar Ingestion` | Ultra-fast open-source time-series database engineered for high-frequency sensor ingestion and real-time SQL analytics. |
 
 </details>
 
@@ -186,6 +195,8 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**Great Expectations**](https://github.com/great-expectations/great_expectations) | `Data Quality` `Automated Testing` | Industry benchmark for declarative data validation, automated pipeline assertions, and living data documentation (*Data Docs*). |
 | [**OpenLineage**](https://github.com/OpenLineage/OpenLineage) | `Data Lineage` `Open Standard` | Standardized framework for collecting operational runtime lineage metadata across Airflow, Spark, dbt, and modern orchestrators. |
 | [**Soda Core**](https://github.com/sodadata/soda-core) | `Data Contracts` `SodaCL` | Developer-friendly declarative data contracts engine and quality monitor integrated directly into transformation pipelines. |
+| [**Open Data Contract Standard (ODCS)**](https://github.com/bitol-io/open-data-contract-standard) | `Data Contracts` `Linux Foundation` | Official vendor-neutral specification (Bitol / LF AI & Data) standardizing enterprise schemas, SLAs, and data quality assertions. |
+| [**Data Contract CLI**](https://github.com/datacontract/datacontract-cli) | `Contract Testing` `CI/CD Validation` | Open-source CLI for linting, breaking-change detection, and automated ODCS contract testing across warehouses and streams. |
 
 </details>
 
@@ -200,6 +211,9 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**Apache Arrow**](https://github.com/apache/arrow) | `Columnar In-Memory` `Zero-Copy` | The global cross-language substrate powering high-throughput in-memory data processing, interoperability, and analytical compute. |
 | [**dbt-core**](https://github.com/dbt-labs/dbt) | `Analytics Engineering` `Data Modeling` | The foundational standard bringing software engineering rigor (git, testing, CI/CD, documentation) to SQL-based data transformations. |
 | [**Apache Superset**](https://github.com/apache/superset) | `Enterprise BI` `Exploratory Viz` | Highly scalable, modern enterprise business intelligence and data visualization platform supporting any SQL dialect. |
+| [**Narwhals**](https://github.com/narwhals-dev/narwhals) | `DataFrame Interop` `Zero Dependencies` | Lightweight, extensible compatibility layer unifying Polars, Pandas, PyArrow, DuckDB, Ibis, Dask, and PySpark behind one API. |
+| [**Apache DataFusion**](https://github.com/apache/datafusion) | `Query Engine` `Rust / Arrow` | Extensible, high-performance SQL and DataFrame query engine built in Rust on top of Apache Arrow. |
+| [**Ibis**](https://github.com/ibis-project/ibis) | `Portable DataFrames` `20+ SQL Backends` | Portable Python DataFrame API compiling expressive analytics seamlessly to DuckDB, Polars, PySpark, Snowflake, and BigQuery. |
 
 </details>
 
@@ -214,6 +228,7 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 | [**vLLM**](https://github.com/vllm-project/vllm) | `LLM Inference` `PagedAttention` | High-throughput, memory-optimized serving engine with continuous batching for production self-hosted LLM deployments. |
 | [**LiteLLM**](https://github.com/BerriAI/litellm) | `AI Gateway` `Proxy & Governance` | Enterprise AI gateway unifying 100+ LLM backends behind an OpenAI-compatible interface with load balancing, rate limiting, and cost controls. |
 | [**Transformers**](https://github.com/huggingface/transformers) | `Foundation Models` `PyTorch / JAX` | The definitive library for downloading, training, fine-tuning, and evaluating state-of-the-art vision, audio, and language models. |
+| [**Headroom**](https://github.com/headroomlabs-ai/headroom) | `Context Compression` `Agent Efficiency` | Compresses tool outputs, logs, and RAG chunks before reaching the LLM, cutting agent token overhead by 60–95%. |
 
 </details>
 
