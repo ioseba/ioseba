@@ -101,6 +101,16 @@ A curated index of canonical, high-impact open-source repositories shaping metal
 </div>
 
 <details open>
+<summary><b>Space Intelligence, Open Orbital APIs &amp; MCP</b></summary>
+<br/>
+
+| Repository | Discipline | Highlights |
+| :--- | :--- | :--- |
+| [**ioseba/whosinorbit-api**](https://github.com/ioseba/whosinorbit-api) | `Open Space API` `MCP Server` `OpenAPI 3.1` | Zero-key **Global Space Compendium API (v2.0)** &amp; remote/stdio **MCP server** (9 live tools): consensus-verified humans in space, observer look angles, CelesTrak orbital groups (weather/military/GNSS), NOAA solar weather &amp; alerts, NASA/JPL asteroids &amp; meteor fireballs, 41 agencies, 18 meteorological fleets, 40 aerospace companies, and deep-space missions. ![Live](https://api.whosinorbit.com/v1/badge.svg) |
+
+</details>
+
+<details open>
 <summary><b>Metallurgy, Scrap Metal Characterization & Steel/Aluminum Inspection</b></summary>
 <br/>
 
